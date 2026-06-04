@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Assignment App</string>
+    <string name="hello">Hello,</string>
+    <string name="student_name">Student!</string>
+    <string name="my_assignments">My Assignments</string>
+    <string name="add_assignment">Add Assignment</string>
+    <string name="assignment_title">Assignment Title</string>
+    <string name="subject">Subject</string>
+    <string name="due_date">Due Date</string>
+    <string name="status">Status</string>
+    <string name="save">Save</string>
+    <string name="pending">Pending</string>
+    <string name="completed">Completed</string>
+    <string name="no_assignments">No assignments yet!</string>
+    <string name="delete">Delete</string>
+</resources>
